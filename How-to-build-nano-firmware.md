@@ -1,4 +1,4 @@
-#Build nano firmware and update it.
+MKS Robin Nano firmware build and transcoding and update it Tutorial.
 ## Build
 - Download this firmware
 - Open workspace. "File -> Open -> Workspace" 
