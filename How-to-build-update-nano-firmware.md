@@ -14,7 +14,8 @@ So far, the compilation phase is complete.
 [Download binEncode](https://raw.githubusercontent.com/makerbase-mks/Software/master/binEncode/binEncode_setup.zip)
 - Transcoding
 ![Transcoding](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware/blob/Nano-firmware-v2.x.x/Picture/4-Transcoding.png)
-- Update firmware
+## Update firmware
+- Copy Robin_nano.bin file to TF card,insert board and reset or repower on, update firmware
 ![Update firmware](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware/blob/Nano-firmware-v2.x.x/Picture/5-Update.png)
 
 
