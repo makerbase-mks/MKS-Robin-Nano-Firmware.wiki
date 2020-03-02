@@ -11,8 +11,10 @@ So far, the compilation phase is complete.
 
 ## Use binEncode software transcoding
 - Since MKS's BootLoader originally had a transcoding function, in order to be compatible with historical issues, you need to use this tool to transcode bin files after compiling the source code.
-[binEncode link：](https://raw.githubusercontent.com/makerbase-mks/Software/master/binEncode/binEncode_setup.zip)
+[Download binEncode](https://raw.githubusercontent.com/makerbase-mks/Software/master/binEncode/binEncode_setup.zip)
 - Transcoding
-
+![Transcoding](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware/blob/Nano-firmware-v2.x.x/Picture/4-Transcoding.png)
 - Update firmware
+![Update firmware](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware/blob/Nano-firmware-v2.x.x/Picture/5-Update.png)
+
 
