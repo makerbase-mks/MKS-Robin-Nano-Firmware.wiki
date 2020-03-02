@@ -2,7 +2,7 @@
 ## Build
 - Download this firmware
 - Open workspace. "File -> Open -> Workspace" 
-![Open workspace](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware/tree/Nano-firmware-v2.x.x/Picture)
+![Open workspace](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware/blob/Nano-firmware-v2.x.x/Picture/1-Open-Workspace.png)
 - Build firmware. "Project -> Build All",Build done, MKS-Robin-Nano-Firmware\EWARM\mksRobinNano\Exe the path will generate a ***.bin file 
 ![Build project](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware/blob/Nano-firmware-v2.x.x/Picture/2-Build.png)
 - Build done and will have Robin_nano35.bin file
