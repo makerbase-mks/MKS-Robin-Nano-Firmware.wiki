@@ -1,1 +1,0 @@
-# I [How to build and update firmware](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware/wiki/How-to-build-nano-firmware)
